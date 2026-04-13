@@ -120,7 +120,7 @@ nav a {
   transition: 0.3s;
 }
 
-/* 🔥 RATIO 9:16 FIX */
+/* 🔥 FOTO 9:16 */
 .card img {
   width: 100%;
   aspect-ratio: 9 / 16;
@@ -191,4 +191,23 @@ button {
   background: #9b5cff;
   border: none;
   color: white;
+}
+
+/* FOOTER (WATERMARK) */
+.footer {
+  text-align: center;
+  padding: 20px;
+  background: linear-gradient(to top, #02020a, transparent);
+  font-size: 14px;
+  color: #aaa;
+}
+
+.footer p {
+  opacity: 0.7;
+  transition: 0.3s;
+}
+
+.footer p:hover {
+  color: #9b5cff;
+  text-shadow: 0 0 10px #9b5cff;
 }
