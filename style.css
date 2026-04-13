@@ -87,9 +87,18 @@ nav a {
 }
 
 .about img {
-  width: 150px;
+  width: 160px;
+  height: 160px;
+  object-fit: cover;
   border-radius: 50%;
   margin: 20px 0;
+  border: 3px solid #9b5cff;
+  box-shadow: 0 0 20px #9b5cff;
+  transition: 0.3s;
+}
+
+.about img:hover {
+  transform: scale(1.05);
 }
 
 /* PORTFOLIO */
@@ -106,14 +115,29 @@ nav a {
 
 .card {
   background: #111;
-  padding: 20px;
   border-radius: 12px;
+  overflow: hidden;
   transition: 0.3s;
+}
+
+.card img {
+  width: 100%;
+  height: 180px;
+  object-fit: cover;
+  transition: 0.3s;
+}
+
+.card-content {
+  padding: 15px;
 }
 
 .card:hover {
   transform: translateY(-10px);
   box-shadow: 0 0 15px #9b5cff;
+}
+
+.card:hover img {
+  transform: scale(1.1);
 }
 
 /* CONTACT */
